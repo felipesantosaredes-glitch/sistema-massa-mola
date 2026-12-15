@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema Massa-Mola | Relatório Experimental - IFMS</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://jsdelivr.net"></script>
+</head>
+
+<body>
+
+  <header>
+    <div class="inst-pill">
+      <span class="inst-dot"></span>
+      Instituto Federal de Mato Grosso do Sul • Campus Três Lagoas - MS
+    </div>
+    <h1>O Período de Oscilação de um Sistema Massa-Mola</h1>
+    <p>Relatório Experimental de Física — Movimento Harmônico Simples (MHS) adaptado para o currículo do 1º Ano do Ensino Médio</p>
+    <div class="meta-tags">
+      <span>Curso Técnico Integrado em Informática</span>
+      <span>Projeto Experimental em Quarteto</span>
+      <span>Ano Letivo: 2026</span>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#introducao">Introdução</a></li>
+      <li><a href="#procedimento">Procedimento e Materiais</a></li>
+      <li><a href="#teoria">Modelo Teórico</a></li>
+      <li><a href="#tabelas">Tabelas de Dados</a></li>
+      <li><a href="#graficos">Análise Gráfica</a></li>
+      <li><a href="#erros">Fontes de Erro</a></li>
+      <li><a href="#conclusoes">Conclusões</a></li>
+      <li><a href="#grupo">Integrantes</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- SEÇÃO A -->
+    <section id="introducao">
+      <div class="section-header">
+        <span class="section-tag">A</span>
+        <h2>Introdução e Pergunta Investigativa</h2>
+      </div>
+      <p>
+        Um sistema Massa-Mola consiste em uma massa pontual suspensa por uma mola. Quando puxada da sua posição de equilíbrio para uma pequena amplitude e liberada, o sistema executa um movimento periódico denominado <strong>Movimento Harmônico Simples (MHS)</strong>.
+      </p>
+      <p>
+        O período de oscilação (<strong>T</strong>) é o tempo necessário para o sistema completar um ciclo inteiro de ida e volta. A teoria prevê que o período depende apenas da massa do peso (<strong>M</strong>) e da constante elástica da mola (<strong>K</strong>, medida em N/m), sendo independente da amplitude inicial do objeto.
+      </p>
+      <p>
+        Este projeto investiga essa relação através de medições sistemáticas do tempo para 10 oscilações completas, variando as constantes elásticas, as massas dos pesos e a amplitude inicial.
+      </p>
+
+      <div class="question-grid">
+        <div class="highlight-card">
+          <strong>Questão Principal</strong>
+          Como é que a constante elástica da mola afeta o período de oscilação de um sistema massa-mola?
+        </div>
+        <div class="highlight-card red-accent">
+          <strong>Pergunta Investigativa</strong>
+          Como a massa do peso afeta o período de oscilação do sistema?
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO B -->
+    <section id="procedimento">
+      <div class="section-header">
+        <span class="section-tag">B</span>
+        <h2>Procedimento Experimental e Materiais</h2>
+      </div>
+
+      <h3>B.1. Procedimento Experimental</h3>
+      <p>
+        O arranjo experimental consiste em anilhas de ferro suspensas na extremidade inferior de uma mola helicoidal de constante elástica (<em>k</em>), cuja extremidade superior está fixada a uma haste metálica vertical rígida para garantir a estabilidade do conjunto.
+      </p>
+      <p>
+        Com o sistema em repouso na posição de equilíbrio vertical, posiciona-se uma régua vertical paralelamente à mola e marca-se na régua um marcador fiducial alinhado exatamente ao ponto de equilíbrio estático da massa, reduzindo erros de paralaxe durante a leitura. Para cada configuração testada (variando a massa suspensa, a constante elástica da mola ou a amplitude inicial), o conjunto é puxado verticalmente para baixo até a amplitude inicial definida (<strong>A</strong>), medida na régua, e liberado a partir do repouso sem impulso inicial.
+      </p>
+      <p>
+        A medição do tempo é realizada com um cronômetro, observando-se <strong>12 oscilações verticais</strong> do sistema: as <strong>2 primeiras são desconsideradas</strong> para permitir a estabilização do movimento, registrando-se apenas o intervalo necessário para completar as <strong>10 oscilações completas seguintes (T₁₀)</strong>. O uso de 10 oscilações é fundamental para diluir e reduzir a incerteza associada ao tempo de reação humana no acionamento manual do cronômetro. O período individual de uma oscilação é obtido dividindo o tempo registrado por 10 (<strong>T = T₁₀ / 10</strong>). Este procedimento é repetido <strong>5 vezes</strong> para cada configuração a fim de obter a média e o desvio padrão das medições.
+      </p>
+
+      <h3>B.2. Materiais Utilizados</h3>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Material</th>
+              <th>Especificação</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Massa de prova (Anilhas)</strong></td>
+              <td>Pesos de metal 9,4 g e 40 g</td>
+            </tr>
+            <tr>
+              <td><strong>Molas helicoidais</strong></td>
+              <td>Molas metálicas com diferentes constantes elásticas (<em>k</em>)</td>
+            </tr>
+            <tr>
+              <td><strong>Suporte rígido</strong></td>
+              <td>Haste metálica vertical</td>
+            </tr>
+            <tr>
+              <td><strong>Ponto de fixação</strong></td>
+              <td>Suporte superior na haste</td>
+            </tr>
+            <tr>
+              <td><strong>Régua (1 m)</strong></td>
+              <td>Para medição da posição de equilíbrio e da amplitude inicial (<em>A</em>)</td>
+            </tr>
+            <tr>
+              <td><strong>Celular (Cronômetro)</strong></td>
+              <td>Para medição do tempo de 10 oscilações completas (<em>t₁₀</em>)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SEÇÃO C -->
+    <section id="teoria">
+      <div class="section-header">
+        <span class="section-tag">C</span>
+        <h2>Modelo Físico-Teórico</h2>
+      </div>
+      <p>
+        Um sistema massa-mola ideal é constituído por uma massa pontual (<strong>M</strong>) suspensa por uma mola de massa desprezível e constante elástica (<strong>K</strong>). Quando a massa é afastada de sua posição de equilíbrio vertical por um deslocamento (<strong>X</strong>) dentro do regime elástico da mola, a força restauradora resultante que atua sobre o sistema é descrita pela <strong>Lei de Hooke</strong>, onde o sinal negativo indica que a força atua sempre no sentido oposto ao deslocamento, apontando de volta para a posição de equilíbrio.
+      </p>
+
+      <div class="formula-grid">
+        <div class="formula-card">
+          <span class="formula-title">Lei de Hooke</span>
+          <span class="formula-math">F<sub>restauradora</sub> = -K × X</span>
+          <span class="formula-desc">Força restauradora oposta ao deslocamento</span>
+        </div>
+        <div class="formula-card">
+          <span class="formula-title">2ª Lei de Newton e MHS</span>
+          <span class="formula-math">M·a = -K·X → a = -(K/M)·X</span>
+          <span class="formula-desc">Equação característica do MHS</span>
+        </div>
+        <div class="formula-card">
+          <span class="formula-title">Período de Oscilação (T)</span>
+          <span class="formula-math">T = 2π · √(M / K)</span>
+          <span class="formula-desc">Tempo de um ciclo completo (ida e volta)</span>
+        </div>
+        <div class="formula-card">
+          <span class="formula-title">Linearização (T² × M)</span>
+          <span class="formula-math">T² = (4π² / K) × M</span>
+          <span class="formula-desc">Inclinação M<sub>reta</sub> = 4π² / k</span>
+        </div>
+      </div>
+
+      <h3>Propriedades Teóricas e Limitações do Modelo</h3>
+      <ul class="styled-list">
+        <li>O período (<strong>T</strong>) aumenta proporcionalmente à raiz quadrada da massa (<strong>M</strong>) suspensa.</li>
+        <li>O período (<strong>T</strong>) é inversamente proporcional à raiz quadrada da constante elástica (<strong>K</strong>) da mola.</li>
+        <li>O período (<strong>T</strong>) independe da amplitude inicial (<strong>A₀</strong>) do movimento dentro do limite elástico.</li>
+        <li><strong>Limitações do Modelo Utilizado:</strong> O modelo teórico ideal assume que a mola não possui massa, que não há resistência do ar ou atrito interno significativo e que a deformação permanece estritamente dentro do regime elástico linear (sem deformação permanente). Pequenos desvios em relação a essas premissas — como a própria massa da mola em movimento — constituem fontes de incerteza experimental.</li>
+      </ul>
+    </section>
+
+    <!-- SEÇÃO D -->
+    <section id="tabelas">
+      <div class="section-header">
+        <span class="section-tag">D</span>
+        <h2>Tabelas de Dados Brutos e Processados</h2>
+      </div>
+
+      <h3>Tabela 1: Dependência com a Massa do Corpo Suspenso (m)</h3>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Ensaio</th>
+              <th>Massa (M) [kg]</th>
+              <th>T1 [s]</th>
+              <th>T2 [s]</th>
+              <th>T3 [s]</th>
+              <th>T4 [s]</th>
+              <th>T5 [s]</th>
+              <th>Dispersão (T<sub>MÁX</sub> - T<sub>MÍN</sub>) [s]</th>
+              <th>Tempo Médio (T<sub>10</sub>) [s]</th>
+              <th>Período Médio (T) [s]</th>
+              <th>Período Quadrático (T²) [s²]</th>
+            </tr>
+          </thead>
+          <tbody>
+                       <tr>
+              <td>1</td>
+              <td class="highlight-cell">0,0191</td>
+              <td>3,84</td>
+              <td>3,95</td>
+              <td>3,83</td>
+              <td>3,75</td>
+              <td>3,75</td>
+              <td>0,20</td>
+              <td>3,82</td>
+              <td class="highlight-cell">0,382</td>
+              <td>0,1459</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td class="highlight-cell">0,0285</td>
+              <td>4,10</td>
+              <td>4,10</td>
+              <td>4,07</td>
+              <td>3,97</td>
+              <td>3,97</td>
+              <td>0,13</td>
+              <td>4,04</td>
+              <td class="highlight-cell">0,404</td>
+              <td>0,1632</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td class="highlight-cell">0,0379</td>
+              <td>4,23</td>
+              <td>4,09</td>
+              <td>4,25</td>
+              <td>4,13</td>
+              <td>4,16</td>
+              <td>0,16</td>
+              <td>4,17</td>
+              <td class="highlight-cell">0,417</td>
+              <td>0,1739</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td class="highlight-cell">0,0473</td>
+              <td>5,28</td>
+              <td>5,20</td>
+              <td>5,31</td>
+              <td>5,13</td>
+              <td>5,16</td>
+              <td>0,18</td>
+              <td>5,22</td>
+              <td class="highlight-cell">0,522</td>
+              <td>0,2725</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td class="highlight-cell">0,0567</td>
+              <td>5,87</td>
+              <td>5,89</td>
+              <td>5,91</td>
+              <td>6,03</td>
+              <td>6,07</td>
+              <td>0,20</td>
+              <td>5,95</td>
+              <td class="highlight-cell">0,595</td>
+              <td>0,3540</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Tabela 2: Dependência com a Constante Elástica da Mola (k)</h3>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Ensaio</th>
+              <th>Constante Elástica (k) [N/m]</th>
+              <th>T1 [s]</th>
+              <th>T2 [s]</th>
+              <th>T3 [s]</th>
+              <th>T4 [s]</th>
+              <th>T5 [s]</th>
+              <th>Dispersão (T<sub>MÁX</sub> - T<sub>MÍN</sub>) [s]</th>
+              <th>Tempo Médio (T<sub>10</sub>) [s]</th>
+              <th>Período Médio (T) [s]</th>
+              <th>Período Quadrático (T²) [s²]</th>
+              <th>Razão Inversa (1/k) [m/N]</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td class="highlight-cell">2,25</td>
+              <td>11,43</td>
+              <td>11,51</td>
+              <td>11,42</td>
+              <td>11,32</td>
+              <td>11,40</td>
+              <td>0,19</td>
+              <td>11,42</td>
+              <td class="highlight-cell">1,142</td>
+              <td>1,303</td>
+              <td>0,444</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td class="highlight-cell">3,00</td>
+              <td>9,54</td>
+              <td>9,58</td>
+              <td>9,64</td>
+              <td>9,62</td>
+              <td>9,67</td>
+              <td>0,13</td>
+              <td>9,61</td>
+              <td class="highlight-cell">0,961</td>
+              <td>0,924</td>
+              <td>0,333</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td class="highlight-cell">5,30</td>
+              <td>7,15</td>
+              <td>7,24</td>
+              <td>7,25</td>
+              <td>7,16</td>
+              <td>7,28</td>
+              <td>0,13</td>
+              <td>7,22</td>
+              <td class="highlight-cell">0,722</td>
+              <td>0,521</td>
+              <td>0,189</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td class="highlight-cell">9,81</td>
+              <td>5,26</td>
+              <td>5,20</td>
+              <td>5,36</td>
+              <td>5,23</td>
+              <td>5,36</td>
+              <td>0,16</td>
+              <td>5,28</td>
+              <td class="highlight-cell">0,528</td>
+              <td>0,279</td>
+              <td>0,102</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Tabela 3: Dependência com a Amplitude Inicial de Soltura (A₀)</h3>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Ensaio</th>
+              <th>Amplitude Inicial (A₀) [cm]</th>
+              <th>T1 [s]</th>
+              <th>T2 [s]</th>
+              <th>T3 [s]</th>
+              <th>T4 [s]</th>
+              <th>T5 [s]</th>
+              <th>Dispersão (T<sub>MÁX</sub> - T<sub>MÍN</sub>) [s]</th>
+              <th>Tempo Médio (T<sub>10</sub>) [s]</th>
+              <th>Período Médio (T) [s]</th>
+              <th>Razão T<sub>A0</sub> / T<sub>0</sub></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td class="highlight-cell">64</td>
+              <td>4,36</td>
+              <td>4,31</td>
+              <td>4,29</td>
+              <td>4,22</td>
+              <td>4,17</td>
+              <td>0,19</td>
+              <td>4,27</td>
+              <td class="highlight-cell">0,427</td>
+              <td class="highlight-cell">1,00</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td class="highlight-cell">66</td>
+              <td>4,30</td>
+              <td>4,17</td>
+              <td>4,15</td>
+              <td>4,19</td>
+              <td>4,24</td>
+              <td>0,15</td>
+              <td>4,21</td>
+              <td class="highlight-cell">0,421</td>
+              <td class="highlight-cell">0,99</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td class="highlight-cell">68</td>
+              <td>4,16</td>
+              <td>4,09</td>
+              <td>4,24</td>
+              <td>4,17</td>
+              <td>4,15</td>
+              <td>0,15</td>
+              <td>4,16</td>
+              <td class="highlight-cell">0,416</td>
+              <td class="highlight-cell">0,97</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SEÇÃO E: GRÁFICOS -->
+    <section id="graficos">
+      <div class="section-header">
+        <span class="section-tag">E</span>
+        <h2>Análise Gráfica Interativa</h2>
+      </div>
+      <p>Passe o cursor sobre os pontos dos gráficos abaixo para visualizar os valores exatos coletados em cada etapa experimental:</p>
+
+      <h3>1. Dependência com a Massa (m)</h3>
+      <div class="charts-grid">
+        <div class="chart-card">
+          <canvas id="chart1A"></canvas>
+          <div class="chart-caption">
+            <strong>Gráfico 1A — Período Médio (T) em função da Massa (m):</strong> A relação entre o período de oscilação e a massa suspensa apresenta comportamento não linear crescente (o período aumenta proporcionalmente à raiz quadrada da massa: <em>T ∝ √m</em>).
+          </div>
+        </div>
+        <div class="chart-card">
+          <canvas id="chart1B"></canvas>
+          <div class="chart-caption">
+            <strong>Gráfico 1B — Quadrado do Período (T²) em função da Massa (M) (Linearizado):</strong> Os dados ajustam-se à função linear <code>T² = 5,5901m + 0,0100</code> (R² = 0,8755). Pelo coeficiente angular (a = 5,5901 s²/kg), obtém-se:<br>
+            <span class="chart-badge">K_exp = 4π² / 5,5901 ≈ 7,06 N/m</span>
+          </div>
+        </div>
+      </div>
+
+      <h3>2. Dependência com a Constante Elástica (k)</h3>
+      <div class="charts-grid">
+        <div class="chart-card">
+          <canvas id="chart2A"></canvas>
+          <div class="chart-caption">
+            <strong>Gráfico 2A — Período Médio (T) em função da Constante Elástica (k):</strong> Evidencia o comportamento inversamente proporcional não linear (<em>T ∝ 1/√k</em>): quanto mais rígida a mola (maior <em>k</em>), menor é o tempo necessário para completar uma oscilação.
+          </div>
+        </div>
+        <div class="chart-card">
+          <canvas id="chart2B"></canvas>
+          <div class="chart-caption">
+            <strong>Gráfico 2B — Quadrado do Período (T²) em função de (1/k) (Linearizado):</strong> Excelente aderência ao modelo teórico: <code>T² = 2,9673(1/k) - 0,0356</code> (R² = 0,9976). Com inclinação a = 2,9673 N·s²/m, determina-se a massa total oscilante:<br>
+            <span class="chart-badge">M_exp = 2,9673 / 4π² ≈ 0,0752 kg (75,2 g)</span>
+          </div>
+        </div>
+      </div>
+
+      <h3>3. Dependência com a Amplitude Inicial (A₀)</h3>
+      <div class="charts-grid">
+        <div class="chart-card">
+          <canvas id="chart3"></canvas>
+          <div class="chart-caption">
+            <strong>Gráfico 3 — Razão Normalizada (T<sub>A0</sub>/T<sub>0</sub>) vs. Amplitude Inicial (A₀):</strong> A linha de tendência ajustada (<code>T_A0/T_0 = -0,0064A₀ + 1,4118</code>) apresenta inclinação praticamente nula (-0,0064 cm⁻¹), permanecendo próxima ao valor teórico unitário (1,00) e comprovando o <strong>isocronismo</strong> no MHS.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO F: FONTES DE ERRO -->
+    <section id="erros">
+      <div class="section-header">
+        <span class="section-tag">F</span>
+        <h2>Discussão de Fontes de Erro</h2>
+      </div>
+      <p>
+        Embora os resultados experimentais tenham confirmado satisfatoriamente o modelo teórico do Movimento Harmônico Simples (MHS), pequenas discrepâncias observadas nos ajustes lineares — como o coeficiente de determinação R² = 0,8755 na Etapa 1 e os coeficientes lineares não nulos nas equações das retas — decorrem de limitações operacionais e aproximações do modelo ideal:
+      </p>
+      <div class="errors-grid">
+        <div class="error-card">
+          <span class="error-num">01 • Erro Aleatório</span>
+          <h4>Tempo de Reação do Operador</h4>
+          <p>O tempo de reação humano típico no acionamento manual de um cronômetro situa-se entre 0,15 s e 0,20 s, faixa idêntica à dispersão máxima registrada entre as 5 repetições para 10 oscilações (0,13 s a 0,20 s). Cronometrar 10 ciclos consecutivos diluiu a incerteza para apenas <strong>± 0,013 s a ± 0,020 s</strong> no período individual (T).</p>
+        </div>
+        <div class="error-card">
+          <span class="error-num">02 • Erro Sistemático</span>
+          <h4>Massa Efetiva da Mola Não Considerada</h4>
+          <p>Na prática, a mola possui massa própria (<em>m_mola</em>) e parte dela oscila junto com as anilhas, adicionando uma massa efetiva de aproximadamente <strong>m_mola / 3</strong> ao sistema. Isso explica o coeficiente linear positivo (+0,0100 s²) no Gráfico 1B, afetando principalmente os ensaios com massas menores (0,0191 kg).</p>
+        </div>
+        <div class="error-card">
+          <span class="error-num">03 • Erro de Leitura</span>
+          <h4>Erro de Paralaxe na Régua</h4>
+          <p>Qualquer desvio no ângulo de visão do observador em relação à escala da régua vertical introduz erro de paralaxe, estimado entre <strong>± 0,1 cm e ± 0,2 cm</strong> na definição da amplitude inicial de soltura (A₀) e na identificação visual da passagem da massa pelo marcador fiducial no ponto de equilíbrio.</p>
+        </div>
+        <div class="error-card">
+          <span class="error-num">04 • Acoplamento</span>
+          <h4>Oscilações Horizontais Parasitas</h4>
+          <p>Pequenas imperfeições na verticalidade da soltura manual podem transferir impulso lateral ao sistema, gerando oscilações horizontais parasitas (movimento pendular acoplado ao vertical). O descarte das 2 primeiras oscilações antes de iniciar a cronometragem reduziu significativamente esse efeito.</p>
+        </div>
+        <div class="error-card">
+          <span class="error-num">05 • Dissipação</span>
+          <h4>Resistência do Ar e Atrito Interno</h4>
+          <p>Durante as 12 oscilações observadas em cada repetição, a resistência aerodinâmica do ar sobre as anilhas e o atrito interno nas espiras dissipam energia mecânica (oscilação amortecida). Contudo, conforme comprovado na Etapa 3, o amortecimento leve gerou desvios inferiores a 3% no período (T<sub>A0</sub>/T₀ ≈ 1,00).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO G: CONCLUSÕES -->
+    <section id="conclusoes">
+      <div class="section-header">
+        <span class="section-tag">G</span>
+        <h2>Conclusões</h2>
+      </div>
+      <p>
+        A realização deste experimento permitiu investigar e comprovar empiricamente as leis que governam o Movimento Harmônico Simples (MHS) em um sistema massa-mola vertical, respondendo à pergunta investigativa proposta inicialmente:
+      </p>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">Constante Elástica Experimental (Etapa 1)</div>
+          <div class="kpi-value">7,06 N/m</div>
+          <div class="kpi-sub">Relação T ∝ √m • Ajuste linear R² = 0,8755 (a = 5,5901 s²/kg)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Massa Total Oscilante (Etapa 2)</div>
+          <div class="kpi-value">75,2 g</div>
+          <div class="kpi-sub">0,0752 kg • Relação T ∝ 1/√k • Ajuste linear R² = 0,9976</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Verificação do Isocronismo (Etapa 3)</div>
+          <div class="kpi-value">T<sub>A0</sub>/T<sub>0</sub> ≈ 1,00</div>
+          <div class="kpi-sub">Entre 1,00 e 0,97 (64 cm a 68 cm) • Inclinação -0,0064 cm⁻¹</div>
+        </div>
+      </div>
+
+      <ul class="styled-list">
+        <li><strong>Dependência com a massa (m):</strong> O período de oscilação (T) aumenta proporcionalmente à raiz quadrada da massa suspensa (T ∝ √m), conforme evidenciado pelo comportamento linear entre T² e M (R² = 0,8755), determinando-se <strong>k<sub>exp</sub> = 7,06 N/m</strong>.</li>
+        <li><strong>Dependência com a constante elástica (k):</strong> O período de oscilação é inversamente proporcional à raiz quadrada da constante elástica (T ∝ 1/√k), apresentando excelente ajuste linear entre T² e 1/k (R² = 0,9976), extraindo-se <strong>m<sub>exp</sub> = 0,0752 kg (75,2 g)</strong>.</li>
+        <li><strong>Independência em relação à amplitude inicial (A₀):</strong> A variação da amplitude inicial de soltura (entre 64 cm e 68 cm) não alterou significativamente o período de oscilação, mantendo a razão normalizada T<sub>A0</sub>/T₀ próxima da unidade e comprovando a propriedade do <strong>isocronismo</strong> dentro do regime elástico.</li>
+        <li><strong>Eficácia Metodológica:</strong> As estratégias adotadas — fixação rígida da haste com grampo tipo G, uso do marcador fiducial na posição de equilíbrio, descarte das duas primeiras oscilações e cronometragem agrupada de 10 ciclos com 5 repetições — mostraram-se altamente eficazes para minimizar o erro aleatório de reação humana e garantir a consistência dos resultados obtidos.</li>
+      </ul>
+    </section>
+
+    <!-- INTEGRANTES DO GRUPO -->
+    <section id="grupo">
+      <div class="section-header">
+        <span class="section-tag">IFMS</span>
+        <h2>Integrantes do Grupo (Quarteto)</h2>
+      </div>
+      <p>
+        <strong>Instituto Federal de Mato Grosso do Sul (IFMS)</strong> — Campus de Três Lagoas - MS &nbsp;|&nbsp; <strong>Turma:</strong> Curso Técnico Integrado de Nível Médio em Informática (1º Ano — 2026)
+      </p>
+
+      <div class="team-grid">
+        <div class="member-card">
+          <div class="avatar">WB</div>
+          <div class="member-name">Walter Franco Bogamil Neto</div>
+          <div class="member-role">Estudante 1</div>
+        </div>
+        <div class="member-card">
+          <div class="avatar">OE</div>
+          <div class="member-name">Octavio Escobar</div>
+          <div class="member-role">Estudante 2</div>
+        </div>
+        <div class="member-card">
+          <div class="avatar">FA</div>
+          <div class="member-name">Felipe Santos Arredes</div>
+          <div class="member-role">Estudante 3</div>
+        </div>
+        <div class="member-card">
+          <div class="avatar">GE</div>
+          <div class="member-name">Gustavo Escobar</div>
+          <div class="member-role">Estudante 4</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>© 2026 Relatório Experimental — O Período de Oscilação de um Sistema Massa-Mola</strong></p>
+    <p>Instituto Federal de Mato Grosso do Sul (IFMS) • Campus Três Lagoas - MS • Curso Técnico Integrado em Informática</p>
+  </footer>
+<script src="script.js"></script>
+</body>
+
+</html>
+
+
+
